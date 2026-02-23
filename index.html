@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rodrigo Gutierrez | Business Analyst</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <div class="logo-icon"><span class="material-symbols-outlined">analytics</span></div>
+                <span>Rodrigo<span class="text-primary">.Data</span></span>
+            </div>
+            <div class="nav-links desktop-only">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+            </div>
+            <div>
+                <a href="#contact" class="btn btn-primary">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="hero">
+        <div class="glow-blob top-right"></div>
+        <div class="glow-blob bottom-left"></div>
+        
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="badge">
+                    <span class="pulse-dot"></span> Available for hire
+                </div>
+                
+                <h1>Turning Raw Data into <span class="text-gradient">Strategic Decisions</span></h1>
+                
+                <p class="subtitle">
+                    Hi, I'm Rodrigo. A Business Analytics graduate from the University of Manitoba. I bridge the gap between complex datasets and business goals using SQL, Python, and advanced visualizations.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-white">View Work <span class="material-symbols-outlined text-small">arrow_downward</span></a>
+<a href="Rodrigo_Gutierrez_Business_Analyst_Resume.pdf" target="_blank" class="btn btn-outline">
+    <span class="material-symbols-outlined text-small">description</span> Resume
+</a>                </div>
+            </div>
+
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="mac-buttons">
+                        <div class="mac-btn close"></div>
+                        <div class="mac-btn minimize"></div>
+                        <div class="mac-btn expand"></div>
+                    </div>
+                    <div class="terminal-title">query_candidate.sql</div>
+                    <div class="spacer"></div>
+                </div>
+                
+                <div class="terminal-body">
+                    <div class="comment">-- Querying candidate profile</div>
+                    <div>
+                        <span class="keyword">SELECT</span> <span class="variable">name</span>, <span class="variable">degree</span>, <span class="variable">stack</span>
+                    </div>
+                    <div>
+                        <span class="keyword">FROM</span> <span class="string">"analysts_db"</span>
+                    </div>
+                    <div>
+                        <span class="keyword">WHERE</span> <span class="variable">skills</span> <span class="keyword">IN</span> 
+                        (<span class="string">'SQL'</span>, <span class="string">'Python'</span>, <span class="string">'PowerBI'</span>, <span class="string">'Web Dev'</span>)
+                    </div>
+                    <div class="mb-4">
+                        <span class="keyword">AND</span> <span class="variable">location</span> = <span class="string">'Winnipeg, MB'</span>;
+                    </div>
+                    
+                    <div class="terminal-divider"></div>
+                    
+                    <div class="success-text mb-1">➜ Result:</div>
+                    <div class="json-result">
+[
+  {
+    "name": "Rodrigo Gutierrez",
+    "degree": "Business Analytics (U of M)",
+    "status": "Ready to Impact"
+  }
+]<span class="typing-cursor"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Arsenal</h2>
+                <p>My toolkit allows me to extract, manipulate, analyze, and visualize data from any source.</p>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card hover-blue">
+                    <div class="icon-box blue"><span class="material-symbols-outlined">database</span></div>
+                    <h3>SQL & Databases</h3>
+                    <p>BigQuery, PostgreSQL. Expert in CTEs, Window Functions, and data cleansing.</p>
+                    <div class="progress-bg"><div class="progress-bar blue-bar" style="width: 95%"></div></div>
+                </div>
+                <div class="skill-card hover-yellow">
+                    <div class="icon-box yellow"><span class="material-symbols-outlined">code</span></div>
+                    <h3>Python Analysis</h3>
+                    <p>Pandas, NumPy. Handling outliers and automating data processing scripts.</p>
+                    <div class="progress-bg"><div class="progress-bar yellow-bar" style="width: 85%"></div></div>
+                </div>
+                <div class="skill-card hover-orange">
+                    <div class="icon-box orange"><span class="material-symbols-outlined">monitoring</span></div>
+                    <h3>PowerBI & Tableau</h3>
+                    <p>Interactive dashboards, DAX measures, and storytelling with data.</p>
+                    <div class="progress-bg"><div class="progress-bar orange-bar" style="width: 90%"></div></div>
+                </div>
+                <div class="skill-card hover-purple">
+                    <div class="icon-box purple"><span class="material-symbols-outlined">web</span></div>
+                    <h3>Web & Product Dev</h3>
+                    <p>HTML/CSS/JS. Building custom platforms (like PomodoroCrew) and tracking metrics.</p>
+                    <div class="progress-bg"><div class="progress-bar purple-bar" style="width: 88%"></div></div>
+                </div>
+                <div class="skill-card hover-green">
+                    <div class="icon-box green"><span class="material-symbols-outlined">table_chart</span></div>
+                    <h3>Advanced Excel</h3>
+                    <p>Data cleaning, Pivot Tables & Dashboards. Expert in XLOOKUP, INDEX/MATCH, VLOOKUP, and nested IF functions.</p>
+                    <div class="progress-bg"><div class="progress-bar green-bar" style="width: 95%"></div></div>
+                </div>
+                <div class="skill-card hover-blue">
+                    <div class="icon-box blue"><span class="material-symbols-outlined">lightbulb</span></div>
+                    <h3>Data Storytelling & Strategy</h3>
+                    <p>Translating complex data into actionable business strategies. Expert in KPI tracking, A/B testing, and executive data storytelling.</p>
+                    <div class="progress-bg"><div class="progress-bar blue-bar" style="width: 90%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="education-banner">
+        <div class="container text-center">
+            <p class="text-secondary mb-4" style="font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 600;">Proud Alumni Of</p>
+            <div class="edu-logos">
+                
+                <img src="assets/uofm-logo-white.png" alt="University of Manitoba" class="edu-logo logo-blanco"/>
+                
+                <span class="divider-dot"></span>
+                
+                <img src="assets/asper-logo.png" alt="Asper School of Business" class="edu-logo logo-negro"/>
+                
+            </div>
+        </div>
+    </div>
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <h2>Featured Case Studies</h2>
+                    <p>Demonstrating data-driven problem solving.</p>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card large">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1000&auto=format&fit=crop" alt="Aesthetic Coding Background"/>                    </div>
+                    <div class="project-content">
+                        <div class="tags">
+                            <span class="tag tag-blue">SQL (BigQuery)</span>
+                            <span class="tag tag-green">Python</span>
+                        </div>
+                        <h3>Chicago Taxi Fleet Optimization</h3>
+                        <p>Processed over 100M+ rows of taxi data using CTEs and Window Functions. Handled extreme outliers and identified a highly profitable niche: a 49.7% tip margin during the 3 PM shift in Area 30.</p>
+                            <a href="#" id="open-taxi-modal" class="read-more">Read Case Study <span class="material-symbols-outlined text-small">arrow_outward</span></a>                    </div>
+                </div>
+                <div class="project-card large">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="Web Performance Dashboard"/>
+                    </div>
+                    <div class="project-content">
+                        <div class="tags">
+                            <span class="tag tag-purple">HTML/CSS/JS</span>
+                            <span class="tag tag-yellow">Web Perf</span>
+                        </div>
+                        <h3>PomodoroCrew: Web App & Monetization</h3>
+                        <p>Developed and launched a custom productivity web application. Optimized site payload by reducing weight from 10MB to 3MB and engineered a custom ad-serving logic to drive traffic to a proprietary digital template storefront.</p>
+                        <a href="#" id="open-pomodoro-modal" class="read-more">Read Case Study <span class="material-symbols-outlined text-small">arrow_outward</span></a>
+                    </div>
+                </div>
+                <div class="project-card large">
+                    <div class="project-img">
+                        <img src="assets/dashboard.png" alt="British Airways Tableau Dashboard"/>
+                    </div>
+                    <div class="project-content">
+                        <div class="tags">
+                            <span class="tag tag-orange">Tableau</span>
+                            <span class="tag tag-blue">Data Visualization</span>
+                        </div>
+                        <h3>British Airways Experience Analytics</h3>
+                        <p>Designed an interactive Tableau dashboard analyzing passenger reviews (2016–2023). Implemented dynamic parameters to track 7 key performance indicators, revealing a significant underperformance in In-Flight Entertainment across the fleet.</p>
+                        <a href="#" id="open-ba-modal" class="read-more">Read Case Study <span class="material-symbols-outlined text-small">arrow_outward</span></a>
+                    </div>
+                </div>
+
+                <div class="project-card large">
+                    <div class="project-img">
+                        <img src="assets/image.png" alt="Excel Coffee Sales Dashboard"/>
+                    </div>
+                    <div class="project-content">
+                        <div class="tags" style="flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                            <span class="tag tag-green">XLOOKUP & VLOOKUP</span>
+                            <span class="tag tag-blue">INDEX/MATCH</span>
+                            <span class="tag tag-yellow">IF Functions</span>
+                            <span class="tag tag-purple">Data Cleaning</span>
+                            <span class="tag tag-green">Pivot Tables</span>
+                            <span class="tag tag-blue">Dashboards</span>
+                        </div>
+                        <h3>Coffee Sales Analytics Dashboard</h3>
+                        <p>Engineered an interactive sales dashboard to analyze product profitability and customer purchasing habits. Utilized Excel's Data Model to calculate dynamic KPIs like Average Order Value (AOV) and implemented a matrix heatmap to instantly identify top-performing product combinations.</p>
+                        <a href="#" id="open-coffee-modal" class="read-more">Read Case Study <span class="material-symbols-outlined text-small">arrow_outward</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="glow-blob top-right" style="opacity: 0.1; width: 300px; height: 300px;"></div>
+                
+                <h2>Let's <span class="text-gradient">analyze</span> the possibilities.</h2>
+                <p class="subtitle mx-auto">I'm currently available for full-time opportunities. Whether you have a question, a data problem to solve, or just want to say hi, my inbox is always open.</p>
+                
+                <div class="hero-buttons justify-center mt-4">
+                    <a href="mailto:tu.correo@email.com" class="btn btn-primary shadow-glow"><span class="material-symbols-outlined text-small">mail</span> Say Hello</a>
+                    <a href="https://www.linkedin.com/in/rodrigogutierrezh/" target="_blank" class="btn btn-outline"><span class="material-symbols-outlined text-small">public</span> LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    <span class="material-symbols-outlined" style="font-size: 14px; vertical-align: middle;">terminal</span> 
+                    Designed & Built by Rodrigo Gutierrez © 2026
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="taxi-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-taxi-modal" class="modal-close"><span class="material-symbols-outlined">close</span></button>
+            
+            <div class="modal-header">
+                <div class="tags mb-4">
+                    <span class="tag tag-blue">SQL (BigQuery)</span>
+                    <span class="tag tag-green">Data Cleaning</span>
+                </div>
+                <h2>Chicago Taxi Fleet Optimization</h2>
+                <p class="text-secondary">Analyzing 100M+ rows to find the most profitable routes and times.</p>
+            </div>
+
+            <div class="modal-body custom-scrollbar">
+                <h3>The Business Problem</h3>
+                <p>Taxi drivers in Chicago lose valuable time and fuel driving empty or circling low-profit zones. The objective of this project was to identify the exact geographic areas and "Golden Hours" that maximize driver revenue through high tip percentages.</p>
+
+                <h3>Data Processing & Anomaly Handling</h3>
+                <p>I utilized Google BigQuery to process the massive Chicago Taxi public dataset. The primary technical challenge was data cleansing: using <code>WHERE</code> clauses, I filtered out zero-duration trips, negative fares, and extreme anomalies (system-error outliers where tips mathematically exceeded 50%).</p>
+
+                <div class="code-showcase">
+                    <div class="code-header">
+                        <span class="code-dot red"></span><span class="code-dot yellow"></span><span class="code-dot green"></span>
+                        <span class="code-title">golden_hour_analysis.sql</span>
+                    </div>
+                    <pre><code><span class="keyword">WITH</span> trip_stats <span class="keyword">AS</span> (
+    <span class="keyword">SELECT</span> 
+        pickup_community_area, 
+        EXTRACT(HOUR <span class="keyword">FROM</span> trip_start_timestamp) <span class="keyword">AS</span> hour_of_day,
+        tips, 
+        fare,
+        (tips / NULLIF(fare, 0)) * 100 <span class="keyword">AS</span> tip_percentage
+    <span class="keyword">FROM</span> <span class="string">`bigquery-public-data.chicago_taxi_trips.taxi_trips`</span>
+    <span class="keyword">WHERE</span> trip_seconds > 0 
+      <span class="keyword">AND</span> fare > 0 
+      <span class="keyword">AND</span> tips >= 0
+      <span class="keyword">AND</span> (tips / fare) < 0.50 <span class="comment">-- Removing impossible outliers</span>
+)
+<span class="keyword">SELECT</span> 
+    pickup_community_area, 
+    hour_of_day,
+    COUNT(*) <span class="keyword">AS</span> total_trips,
+    ROUND(AVG(tip_percentage), 2) <span class="keyword">AS</span> avg_tip_pct
+<span class="keyword">FROM</span> trip_stats
+<span class="keyword">GROUP BY</span> 1, 2
+<span class="keyword">HAVING</span> total_trips > 500
+<span class="keyword">ORDER BY</span> avg_tip_pct <span class="keyword">DESC</span>
+<span class="keyword">LIMIT</span> 5;</code></pre>
+                </div>
+
+                <h3>Query Results (Top 5 Golden Hours)</h3>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Community Area</th>
+                                <th>Time of Day</th>
+                                <th>Total Trips</th>
+                                <th>Avg Tip %</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="highlight-row">
+                                <td>30 (South Lawndale)</td>
+                                <td>15:00 (3 PM)</td>
+                                <td>3,206</td>
+                                <td>49.74%</td>
+                            </tr>
+                            <tr>
+                                <td>12 (Forest Glen)</td>
+                                <td>11:00 (11 AM)</td>
+                                <td>4,806</td>
+                                <td>49.72%</td>
+                            </tr>
+                            <tr>
+                                <td>76 (O'Hare)</td>
+                                <td>08:00 (8 AM)</td>
+                                <td>12,450</td>
+                                <td>42.15%</td>
+                            </tr>
+                            <tr>
+                                <td>8 (Near North Side)</td>
+                                <td>19:00 (7 PM)</td>
+                                <td>45,120</td>
+                                <td>38.90%</td>
+                            </tr>
+                            <tr>
+                                <td>32 (Loop)</td>
+                                <td>17:00 (5 PM)</td>
+                                <td>52,001</td>
+                                <td>35.40%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>The Actionable Insight</h3>
+                <div class="insight-box">
+                    <span class="material-symbols-outlined text-green text-large">lightbulb</span>
+                    <div>
+                        <h4>The 3:00 PM Fleet Strategy</h4>
+                        <p>The analysis revealed that <strong>Area 30 at 3:00 PM</strong> generates the highest tip margin in the city at <strong>49.74%</strong>. By positioning the fleet in this specific zone during the mid-afternoon shift change, a company can drastically increase driver profitability and retention.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="pomodoro-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-pomodoro-modal" class="modal-close"><span class="material-symbols-outlined">close</span></button>
+            
+            <div class="modal-header">
+                <div class="tags mb-4">
+                    <span class="tag tag-purple">Full-Stack Dev</span>
+                    <span class="tag tag-yellow">Monetization</span>
+                </div>
+                <h2>PomodoroCrew.com Development</h2>
+                <p class="text-secondary">Building, optimizing, and monetizing a custom productivity web application.</p>
+            </div>
+
+            <div class="modal-body custom-scrollbar">
+                <h3>The Initiative</h3>
+                <p>To bridge the gap between analytics and product development, I engineered <strong>PomodoroCrew.com</strong> from the ground up. The goal was to build a functional productivity tool while gaining hands-on experience with web hosting, SSL protocols, and digital monetization strategies.</p>
+
+                <h3>Technical Optimization & Debugging</h3>
+                <p>During deployment, the site faced severe performance bottlenecks. By auditing the network requests and minifying assets, I successfully <strong>reduced the total site weight from over 10MB down to under 3MB</strong>. Additionally, I troubleshot and resolved critical deployment blockers, including <code>ERR_SSL_PROTOCOL_ERROR</code> responses, ensuring a secure and fast user experience.</p>
+
+                <div class="code-showcase">
+                    <div class="code-header">
+                        <span class="code-dot red"></span><span class="code-dot yellow"></span><span class="code-dot green"></span>
+                        <span class="code-title">custom_ad_logic.js</span>
+                    </div>
+                    <pre><code><span class="comment">// Simplified custom ad-serving logic for proprietary products</span>
+<span class="keyword">const</span> digitalProducts = [
+    { <span class="variable">type</span>: <span class="string">'Google Sheet Template'</span>, <span class="variable">url</span>: <span class="string">'ko-fi.com/store/sheet'</span> },
+    { <span class="variable">type</span>: <span class="string">'Notion Planner'</span>, <span class="variable">url</span>: <span class="string">'ko-fi.com/store/notion'</span> },
+    { <span class="variable">type</span>: <span class="string">'PDF Printable'</span>, <span class="variable">url</span>: <span class="string">'ko-fi.com/store/pdf'</span> }
+];
+
+<span class="keyword">function</span> <span class="variable">serveCustomAd</span>() {
+    <span class="comment">// Dynamically injects targeted ads to active sessions</span>
+    <span class="keyword">const</span> activeAd = digitalProducts[Math.floor(Math.random() * digitalProducts.length)];
+    <span class="variable">displayAdBanner</span>(activeAd);
+}</code></pre>
+                </div>
+
+                <h3>Monetization Strategy</h3>
+                <div class="insight-box">
+                    <span class="material-symbols-outlined text-yellow text-large">storefront</span>
+                    <div>
+                        <h4>Custom Ad Integration</h4>
+                        <p>Rather than relying solely on standard AdSense, I engineered a custom ad placement system tailored for the site's initial user sessions. This system successfully redirects user traffic to a Ko-fi storefront, creating a direct sales funnel for digital products like Google Sheet templates, Notion planners, and freebies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div id="ba-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-ba-modal" class="modal-close"><span class="material-symbols-outlined">close</span></button>
+            
+            <div class="modal-header">
+                <div class="tags mb-4">
+                    <span class="tag tag-orange">Tableau</span>
+                    <span class="tag tag-blue">Data Visualization</span>
+                </div>
+                <h2>British Airways Customer Experience</h2>
+                <p class="text-secondary">Interactive dashboard to identify service strengths and areas for immediate improvement.</p>
+            </div>
+
+            <div class="modal-body custom-scrollbar">
+                <h3>The Objective</h3>
+                <p>To analyze historical passenger reviews and provide airline management with an interactive tool to identify service strengths and areas for immediate improvement across different aircraft, continents, and traveler types.</p>
+
+                <h3>Technical Execution</h3>
+                <p><strong>Interactive Filters:</strong> Built a comprehensive dashboard integrating interactive filters for Seat Type, Traveller Type, and Date Range (March 2016 – October 2023).</p>
+                <p><strong>Dynamic Parameters:</strong> Implemented a dynamic parameter ("Pick a metric") allowing users to seamlessly switch the line chart view between Overall Rating, Cabin Staff Service, Food, and other KPIs.</p>
+                <p><strong>Spatial Data:</strong> Utilized spatial data to create a global heat map showing average ratings by country.</p>
+
+                <h3>Key Business Insights Discovered</h3>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Metric / Aircraft</th>
+                                <th>Average Score</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Overall Rating</td>
+                                <td>4.2 / 5</td>
+                                <td>Stable</td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td>In-Flight Entertainment</td>
+                                <td>1.4 / 5</td>
+                                <td>Critical Alert</td>
+                            </tr>
+                            <tr>
+                                <td>Boeing 747-400 (Overall)</td>
+                                <td>4.7 / 5</td>
+                                <td>Top Performer</td>
+                            </tr>
+                            <tr>
+                                <td>A321 Aircraft (Overall)</td>
+                                <td>3.6 / 5</td>
+                                <td>Underperforming</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="insight-box">
+                    <span class="material-symbols-outlined text-orange text-large">flight_takeoff</span>
+                    <div>
+                        <h4>The "Entertainment" Bottleneck</h4>
+                        <p>While the Overall Rating sits at a solid 4.2, In-Flight Entertainment is drastically dragging down the customer experience with a low average of 1.4 out of 5. Furthermore, the A321 struggles at a 3.6 overall rating compared to the Boeing 747-400 (4.7), indicating a clear need for targeted cabin upgrades on specific routes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="excel-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="close-excel-modal" class="modal-close"><span class="material-symbols-outlined">close</span></button>
+            
+            <div class="modal-header">
+                <div class="tags mb-4">
+                    <span class="tag tag-green">Advanced Excel</span>
+                    <span class="tag tag-blue">Data Cleaning</span>
+                </div>
+                <h2>Enterprise Inventory Reconciliation</h2>
+                <p class="text-secondary">Automating data pipelines and highlighting financial discrepancies using Excel.</p>
+            </div>
+
+            <div class="modal-body custom-scrollbar">
+                <h3>The Business Problem</h3>
+                <p>Retail operations often suffer from discrepancies between physical stock, vendor shipments, and system records (Point of Sale). The objective was to eliminate manual copy-pasting and create an automated workflow to flag missing items, calculate inventory value, and identify obsolete stock.</p>
+
+                <h3>Technical Execution & ETL Pipeline</h3>
+                <p>Instead of manually merging CSV files every week, I built a robust pipeline directly within Excel:</p>
+                <ul>
+                    <li style="color: var(--text-secondary); margin-bottom: 8px;"><strong>Power Query:</strong> Connected to a raw folder of weekly vendor CSVs, automating the cleaning process (removing nulls, standardizing text formats, and unpivoting columns).</li>
+                    <li style="color: var(--text-secondary); margin-bottom: 8px;"><strong>Data Modeling:</strong> Used <code>XLOOKUP</code> and <code>INDEX/MATCH</code> to bridge internal SKU numbers with external Vendor IDs seamlessly.</li>
+                    <li style="color: var(--text-secondary); margin-bottom: 8px;"><strong>Dynamic Reporting:</strong> Built an interactive dashboard using Pivot Tables and Slicers to allow management to filter discrepancies by Department and Date.</li>
+                </ul>
+
+                <div class="code-showcase">
+                    <div class="code-header">
+                        <span class="code-dot red"></span><span class="code-dot yellow"></span><span class="code-dot green"></span>
+                        <span class="code-title">Formula Showcase: Dynamic Cost Matching</span>
+                    </div>
+                    <pre><code><span class="comment">=IFERROR(</span>
+    <span class="keyword">XLOOKUP</span>(
+        <span class="variable">[@ProductID]</span>, 
+        <span class="variable">tbl_VendorMaster[SKU]</span>, 
+        <span class="variable">tbl_VendorMaster[UnitCost]</span>
+    ), 
+    <span class="string">"Requires Manual Review"</span>
+<span class="comment">)</span></code></pre>
+                </div>
+
+                <h3>Key Business Insights Discovered</h3>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Department</th>
+                                <th>System vs Physical Variance</th>
+                                <th>Financial Impact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Apparel & Accessories</td>
+                                <td>-1.2%</td>
+                                <td>Normal Shrinkage</td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td>Heavy Duty Parts</td>
+                                <td>-8.5%</td>
+                                <td>$12,450 (Critical)</td>
+                            </tr>
+                            <tr>
+                                <td>Seasonal Items</td>
+                                <td>+2.1%</td>
+                                <td>Overstock Warning</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="insight-box">
+                    <span class="material-symbols-outlined text-green text-large">trending_up</span>
+                    <div>
+                        <h4>Workflow Optimization</h4>
+                        <p>By shifting from manual VLOOKUPs to an automated Power Query pipeline, the weekly reconciliation process was reduced from <strong>4 hours to just 5 minutes</strong> (a simple data refresh). This allowed the team to focus on investigating the $12k variance rather than just formatting spreadsheets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
